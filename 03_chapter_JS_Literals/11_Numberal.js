@@ -22,3 +22,11 @@ console.log(typeof pi);
 console.log(typeof isStudent);
 console.log(typeof nullValue); // object
 console.log(typeof undefinedValue);
+
+
+let name = "Anuj";
+let tool = 'Playwright';
+let message = `Hello ${tool}`;
+
+
+console.log(message);
