@@ -1,9 +1,5 @@
-// && -> AND Gate
-// || -> OR Gate
+let a=4;
+let b=389;
 
-let a = true;
-let b = false;
-
-console.log(a && b);
-console.log(a || b);
-console.log(!a);
+let Exponentiation= a ** b;
+console.log(Exponentiation)

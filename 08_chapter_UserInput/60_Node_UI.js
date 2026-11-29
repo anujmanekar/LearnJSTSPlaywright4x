@@ -1,19 +1,6 @@
-const readline = require('readline');
+let age=34;
 
-const rl = readline.createInterface({
-    input: process.stdin,
-    output: process.stdout
-});
+let anuj= age> 18? "adult" : "Yes";
 
-rl.question("Enter a number: ", (input) => {
-       let num = Number(input);
+console.log(`Yes, Anuj is ${anuj}`);
 
-    if (num % 2 === 0) {
-        console.log(num + " is Even");
-    } else {
-        console.log(num + " is Odd");
-    }
-
-    rl.close(); 
-
-});

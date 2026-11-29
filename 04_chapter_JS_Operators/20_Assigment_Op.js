@@ -1,7 +1,11 @@
-let x = 10;
-x = "PrrammodDutta";
-console.log(x);
+let a=2345;
 
-let x1 = 10;
-x1  = x1 +5;
-console.log(x1);
+let b=4;
+
+let sum = a+b;
+let sum1= b-a;
+let sum2= b*1;
+
+console.log(sum);
+console.log(sum1);
+console.log(sum2);
